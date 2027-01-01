@@ -1,0 +1,52 @@
+services:
+  db:
+    build:
+      context: ./infra/db
+      dockerfile: Dockerfile
+    container_name: vandu-hue-db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-vandu_hue}
+      POSTGRES_USER: ${POSTGRES_USER:-vandu}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_local_only}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-vandu} -d ${POSTGRES_DB:-vandu_hue}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    container_name: vandu-hue-api
+    environment:
+      APP_ENV: local
+      DATA_SOURCE: ${DATA_SOURCE:-fixture}
+      FIXTURE_PATH: /app/tests/fixtures/p1.json
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-vandu}:${POSTGRES_PASSWORD:-change_me_local_only}@db:5432/${POSTGRES_DB:-vandu_hue}
+      CORS_ORIGINS: http://localhost:5173,http://localhost:8080
+      LLM_PROVIDER: ${LLM_PROVIDER:-none}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    container_name: vandu-hue-web
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:

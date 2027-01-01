@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/features/agent/chatpanel.tsx","./src/features/guidance/guidancecontrols.tsx","./src/features/itinerary/itinerarypanel.tsx","./src/features/map/huemap.tsx","./src/features/places/placedetailpanel.tsx","./src/lib/apiclient.ts","./src/lib/geo.ts","./src/lib/normalize.ts","./src/types/contracts.ts"],"version":"5.9.3"}
