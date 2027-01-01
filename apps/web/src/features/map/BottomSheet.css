@@ -1,0 +1,100 @@
+/* Bảng thông tin kéo được trên mobile (P1-06). Từ 960px trở lên bảng là cột cố định bên phải. */
+.sheet-header {
+  display: none;
+}
+
+@media (max-width: 959.98px) {
+  /* Bản đồ và bảng chia nhau chiều cao, bảng không che dòng ghi công OpenStreetMap. */
+  .workspace {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .workspace > .map-container {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .sheet.sheet-draggable {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    height: var(--sheet-height);
+    max-height: none;
+    padding: 0;
+    overflow: hidden;
+    transition: height 180ms ease-out;
+  }
+
+  .sheet.sheet-draggable.dragging {
+    transition: none;
+  }
+
+  .sheet-header {
+    position: relative;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 52px;
+    padding: 0 6px 0 14px;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .dragging .sheet-header {
+    cursor: grabbing;
+  }
+
+  .sheet-grip {
+    position: absolute;
+    top: 7px;
+    left: 50%;
+    width: 40px;
+    height: 4px;
+    margin-left: -20px;
+    border-radius: 2px;
+    background: var(--muted);
+  }
+
+  .sheet-title {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .sheet-step {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: none;
+    color: var(--text);
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .sheet-step[aria-disabled='true'] {
+    opacity: 0.35;
+    cursor: default;
+  }
+
+  .sheet-body {
+    flex: 1;
+    min-height: 0;
+    padding: 4px 14px 12px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  /* Khi thu gọn, nội dung bị khuất không được nhận tiêu điểm bàn phím. */
+  .sheet-body.collapsed {
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet.sheet-draggable {
+    transition: none;
+  }
+}

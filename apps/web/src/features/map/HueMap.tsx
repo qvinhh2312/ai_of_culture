@@ -6,7 +6,7 @@ const HUE_CENTER: [number, number] = [16.4698, 107.5784]
 const DEFAULT_ZOOM = 13
 const TILE_URL =
   (import.meta.env.VITE_MAP_TILE_URL as string | undefined) ??
-  'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png'
+  'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
 
 interface HueMapProps {
   places: Place[]
@@ -38,7 +38,12 @@ export function HueMap({ places, selectedId, onSelectPlace }: HueMapProps) {
     markersRef.current = L.layerGroup().addTo(map)
     mapRef.current = map
 
+    // Kéo bảng thông tin làm đổi kích thước khung bản đồ; Leaflet chỉ tự theo dõi cửa sổ.
+    const resizeObserver = new ResizeObserver(() => map.invalidateSize({ animate: false }))
+    resizeObserver.observe(containerRef.current)
+
     return () => {
+      resizeObserver.disconnect()
       map.remove()
       mapRef.current = null
       markersRef.current = null

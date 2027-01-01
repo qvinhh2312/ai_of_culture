@@ -2,6 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { ChatPanel } from './features/agent/ChatPanel'
 import { GuidanceControls } from './features/guidance/GuidanceControls'
 import { ItineraryPanel } from './features/itinerary/ItineraryPanel'
+import { BottomSheet } from './features/map/BottomSheet'
+import type { SheetSnap } from './features/map/BottomSheet'
 import { HueMap } from './features/map/HueMap'
 import { PlaceDetailPanel } from './features/places/PlaceDetailPanel'
 import { apiClient, ApiClientError } from './lib/apiClient'
@@ -19,6 +21,7 @@ export function App() {
   const [places, setPlaces] = useState<Place[]>([])
   const [simulated, setSimulated] = useState(true)
   const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [sheetSnap, setSheetSnap] = useState<SheetSnap>('half')
   const [query, setQuery] = useState('')
   const [loadingPlaces, setLoadingPlaces] = useState(false)
   const [placesError, setPlacesError] = useState<string | null>(null)
@@ -55,6 +58,12 @@ export function App() {
   }, [loadPlaces])
 
   const selectedPlace = places.find((p) => p.id === selectedId) ?? null
+
+  const handleSelectPlace = useCallback((placeId: string) => {
+    setSelectedId(placeId)
+    // Chạm marker khi bảng đang thu gọn thì mở bảng để thấy chi tiết.
+    setSheetSnap((current) => (current === 'collapsed' ? 'half' : current))
+  }, [])
 
   const handleStartRemoteTour = async (placeId: string) => {
     try {
@@ -157,9 +166,9 @@ export function App() {
       </header>
 
       <main className="workspace">
-        <HueMap places={places} selectedId={selectedId} onSelectPlace={setSelectedId} />
+        <HueMap places={places} selectedId={selectedId} onSelectPlace={handleSelectPlace} />
 
-        <aside className="sheet">
+        <BottomSheet snap={sheetSnap} onSnapChange={setSheetSnap} contentKey={selectedId}>
           <div className="row" style={{ marginBottom: 10 }}>
             <input
               className="input"
@@ -204,7 +213,7 @@ export function App() {
                   key={place.id}
                   type="button"
                   className={`place-item ${selectedId === place.id ? 'selected' : ''}`}
-                  onClick={() => setSelectedId(place.id)}
+                  onClick={() => handleSelectPlace(place.id)}
                 >
                   <strong>
                     {place.id} · {place.name}
@@ -244,7 +253,7 @@ export function App() {
               </div>
             </div>
           ) : null}
-        </aside>
+        </BottomSheet>
       </main>
     </div>
   )
