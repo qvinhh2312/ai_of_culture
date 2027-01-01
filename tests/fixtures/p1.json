@@ -1,0 +1,101 @@
+{
+  "simulated": true,
+  "places": [
+    {
+      "id": "D01",
+      "name": "Đại Nội Huế",
+      "type": "monument",
+      "location": {
+        "lat": 16.47,
+        "lng": 107.57
+      },
+      "description": null,
+      "media": [],
+      "reviews": [],
+      "sources": [],
+      "schedule": null
+    },
+    {
+      "id": "D02",
+      "name": "Chùa Thiên Mụ",
+      "type": "monument",
+      "location": {
+        "lat": 16.474999999999998,
+        "lng": 107.57499999999999
+      },
+      "description": null,
+      "media": [],
+      "reviews": [],
+      "sources": [],
+      "schedule": null
+    },
+    {
+      "id": "H01",
+      "name": "Lễ hội đền Huyền Trân",
+      "type": "festival",
+      "location": {
+        "lat": 16.48,
+        "lng": 107.58
+      },
+      "description": null,
+      "media": [],
+      "reviews": [],
+      "sources": [],
+      "schedule": {
+        "year": 2027,
+        "status": "unconfirmed",
+        "date": null,
+        "period": null
+      }
+    }
+  ],
+  "session": {
+    "id": "mock-session",
+    "placeId": "D01",
+    "mode": "remote",
+    "state": "paused",
+    "currentStopId": "S1",
+    "visited": [
+      "S1"
+    ]
+  },
+  "route": {
+    "placeId": "D01",
+    "stops": [
+      {
+        "id": "S1",
+        "visitMinutes": 0
+      },
+      {
+        "id": "S2",
+        "visitMinutes": 10
+      },
+      {
+        "id": "EXIT",
+        "visitMinutes": 0
+      }
+    ],
+    "edges": [
+      {
+        "from": "S1",
+        "to": "EXIT",
+        "minutes": 8
+      },
+      {
+        "from": "S1",
+        "to": "S2",
+        "minutes": 6
+      },
+      {
+        "from": "S2",
+        "to": "EXIT",
+        "minutes": 8
+      }
+    ]
+  },
+  "answer": {
+    "status": "insufficient_evidence",
+    "text": "Chưa đủ nguồn để trả lời.",
+    "citations": []
+  }
+}
