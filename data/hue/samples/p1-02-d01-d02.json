@@ -1,0 +1,204 @@
+{
+  "package": "P1-02",
+  "batch": 1,
+  "generatedAt": "2027-01-02T10:50:00+07:00",
+  "author": "Nguyễn Thành Công",
+  "qcStatus": "pending_review",
+  "simulated": false,
+  "note": "Mẫu bàn giao P1-02 (chờ Lã Thái Minh kiểm D01–D02 và Trịnh Tuấn Phong kiểm media/stops). Không nhập vào DB nghiệm thu trước khi chuyển sang status='dat'.",
+  "places": [
+    {
+      "id": "D01",
+      "name": "Đại Nội Huế",
+      "altNames": [
+        "Hoàng thành Huế",
+        "Imperial City of Hue",
+        "Kinh thành Huế (khu Hoàng thành)"
+      ],
+      "type": "monument",
+      "area": "Trung tâm TP Huế",
+      "address": "Đường 23 Tháng 8, phường Thuận Hòa, TP Huế",
+      "location": {
+        "lat": 16.4697,
+        "lng": 107.5778
+      },
+      "topics": [
+        "history",
+        "architecture"
+      ],
+      "description": "Trung tâm hành chính và nghi lễ của triều Nguyễn (1802–1945), gồm Hoàng thành và Tử Cấm thành trong Quần thể Di tích Cố đô Huế.",
+      "openHours": "Mùa hè (16/03–15/10): 06:30–18:00 (bán vé 06:30–17:30); Mùa đông (16/10–15/03): 07:00–17:30 (bán vé 07:00–17:00)",
+      "ticketFeeVnd": 200000,
+      "durationMinutes": 90,
+      "media": [
+        {
+          "id": "MED-D01-01",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Meridian_Gate%2C_Hue_%28I%29.jpg",
+          "caption": "Ngọ Môn — cổng chính phía Nam Hoàng thành Huế (Đại Nội Huế)",
+          "authorCredit": "Supanut Arunoprayote (Wikimedia Commons)",
+          "licenseType": "CC BY 4.0",
+          "permissionStatus": "cleared"
+        }
+      ],
+      "reviews": [],
+      "sources": [
+        {
+          "id": "SRC-D01-01",
+          "title": "Bảng giá vé tham quan các điểm di tích Huế",
+          "publisher": "Trung tâm Bảo tồn Di tích Cố đô Huế",
+          "url": "https://hueworldheritage.org.vn/Thong-tin-tham-quan/Gia-ve",
+          "status": "pending_review"
+        },
+        {
+          "id": "SRC-D01-02",
+          "title": "Nước Đại Nam trên Cửu Đỉnh",
+          "publisher": "Trung tâm Bảo tồn Di tích Cố đô Huế",
+          "url": "https://hueworldheritage.org.vn/Di-san/Chi-tiet/tid/NUOC-DAI-NAM-TREN-CUU-DINH/pid/1A3001D4-C2A6-4B7F-911C-B02300F2486E/cid/EC011130-B2C1-47C9-BCAD-AE660087B097",
+          "status": "pending_review"
+        },
+        {
+          "id": "SRC-D01-03",
+          "title": "Hoàng thành Huế — tổng quan và tọa độ",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_th%C3%A0nh_Hu%E1%BA%BF",
+          "status": "pending_review"
+        },
+        {
+          "id": "SRC-D01-09",
+          "title": "Complex of Hué Monuments (UNESCO Ref. 678)",
+          "publisher": "UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/en/list/678/",
+          "status": "pending_review"
+        }
+      ],
+      "stopIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "EXIT"
+      ],
+      "schedule": null
+    },
+    {
+      "id": "D02",
+      "name": "Chùa Thiên Mụ",
+      "altNames": [
+        "Chùa Linh Mụ",
+        "Thien Mu Pagoda",
+        "Thiên Mụ Tự"
+      ],
+      "type": "monument",
+      "area": "Kim Long - Bờ Bắc sông Hương",
+      "address": "Đường Nguyễn Phúc Nguyên, phường Kim Long (đồi Hà Khê), TP Huế",
+      "location": {
+        "lat": 16.4536,
+        "lng": 107.5448
+      },
+      "topics": [
+        "history",
+        "architecture"
+      ],
+      "description": "Ngôi cổ tự khởi lập năm 1601 dưới thời chúa Nguyễn Hoàng, tọa lạc trên đồi Hà Khê bên bờ Bắc sông Hương.",
+      "openHours": "Hằng ngày: khoảng 07:00–17:00 (khu chính điện có thể đóng nội viện vào giờ nghỉ hoặc hành lễ)",
+      "ticketFeeVnd": 0,
+      "durationMinutes": 45,
+      "media": [
+        {
+          "id": "MED-D02-01",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-01.jpg",
+          "caption": "Tháp Phước Duyên và khuôn viên Chùa Thiên Mụ bên bờ Bắc sông Hương, Huế",
+          "authorCredit": "CEphoto, Uwe Aranas (Wikimedia Commons)",
+          "licenseType": "CC BY-SA 3.0",
+          "permissionStatus": "cleared"
+        }
+      ],
+      "reviews": [],
+      "sources": [
+        {
+          "id": "SRC-D02-01",
+          "title": "Cổng thông tin Cục Di sản văn hóa (đối chiếu bảo vật chùa Thiên Mụ)",
+          "publisher": "Cục Di sản văn hóa",
+          "url": "https://dsvh.gov.vn/",
+          "status": "pending_review"
+        },
+        {
+          "id": "SRC-D02-02",
+          "title": "Cổng thông tin Bảo tàng Lịch sử Quốc gia (đối chiếu lịch sử chùa Thiên Mụ)",
+          "publisher": "Bảo tàng Lịch sử Quốc gia",
+          "url": "https://baotanglichsu.vn/",
+          "status": "pending_review"
+        },
+        {
+          "id": "SRC-D02-03",
+          "title": "Chùa Thiên Mụ — lịch sử và tọa độ",
+          "publisher": "Wikipedia tiếng Việt",
+          "url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_M%E1%BB%A5",
+          "status": "pending_review"
+        }
+      ],
+      "stopIds": [],
+      "schedule": null
+    }
+  ],
+  "stops": {
+    "placeId": "D01",
+    "items": [
+      {
+        "id": "S1",
+        "name": "Ngọ Môn",
+        "orderIndex": 1,
+        "visitMinutes": 10,
+        "nextStopId": "S2",
+        "sourceId": "SRC-D01-04",
+        "isExit": false
+      },
+      {
+        "id": "S2",
+        "name": "Điện Thái Hòa",
+        "orderIndex": 2,
+        "visitMinutes": 15,
+        "nextStopId": "S3",
+        "sourceId": "SRC-D01-05",
+        "isExit": false
+      },
+      {
+        "id": "S3",
+        "name": "Hiển Lâm Các",
+        "orderIndex": 3,
+        "visitMinutes": 8,
+        "nextStopId": "S4",
+        "sourceId": "SRC-D01-06",
+        "isExit": false
+      },
+      {
+        "id": "S4",
+        "name": "Thế Miếu",
+        "orderIndex": 4,
+        "visitMinutes": 12,
+        "nextStopId": "S5",
+        "sourceId": "SRC-D01-07",
+        "isExit": false
+      },
+      {
+        "id": "S5",
+        "name": "Cửu Đỉnh",
+        "orderIndex": 5,
+        "visitMinutes": 10,
+        "nextStopId": "EXIT",
+        "sourceId": "SRC-D01-02",
+        "isExit": false
+      },
+      {
+        "id": "EXIT",
+        "name": "Lối ra cổng Ngọ Môn",
+        "orderIndex": 6,
+        "visitMinutes": 0,
+        "nextStopId": null,
+        "sourceId": "SRC-D01-04",
+        "isExit": true
+      }
+    ]
+  }
+}
