@@ -1,0 +1,98 @@
+{
+  "id": "H01",
+  "name": "Lễ hội đền Huyền Trân",
+  "alternateNames": [],
+  "type": "festival",
+  "region": "Phường An Tây, Huế",
+  "address": "Trung tâm Văn hóa Huyền Trân (151 Thiên Thai, phường An Tây, quận Thuận Hóa)",
+  "addressNote": "Ghi nguyên văn theo nguồn. Cần đối chiếu tên đơn vị hành chính hiện hành trước khi hiển thị.",
+  "location": null,
+  "schedule": {
+    "year": 2027,
+    "calendar": "lunar",
+    "period": "Mùng 9 tháng Giêng âm lịch hằng năm; kỳ 2026 diễn ra từ mùng 8 đến mùng 9",
+    "date": null,
+    "timeWindow": null,
+    "status": "unconfirmed",
+    "statusLabel": "Chưa công bố lịch 2027",
+    "citations": [
+      { "sourceId": "SRC-H01-01", "quote": "được tổ chức vào ngày mùng 9 tháng Giêng Âm lịch hàng năm tại đền Huyền Trân" },
+      { "sourceId": "SRC-H01-01", "quote": "Năm nay, Lễ hội đền Huyền Trân diễn ra trong 2 ngày, từ ngày mùng 8 đến ngày mùng 9 tháng Giêng Âm lịch." }
+    ],
+    "lastDocumentedEdition": {
+      "year": 2026,
+      "title": "Lễ hội Đền Huyền Trân xuân Bính Ngọ 2026 “Ngưỡng vọng tiền nhân”",
+      "dateFrom": "2026-02-24",
+      "dateTo": "2026-02-25",
+      "sourceId": "SRC-H01-01",
+      "quote": "24/02/2026 - 25/02/2026"
+    }
+  },
+  "activities": [
+    { "name": "Lễ rước kiệu", "sourceId": "SRC-H01-01" },
+    { "name": "Lễ tế", "sourceId": "SRC-H01-01" },
+    { "name": "Dâng hương", "sourceId": "SRC-H01-01" },
+    { "name": "Cầu nguyện quốc thái dân an", "sourceId": "SRC-H01-01" },
+    { "name": "Các hoạt động văn hóa, thể thao và vui chơi giải trí khác (nguồn không nêu cụ thể)", "sourceId": "SRC-H01-01" }
+  ],
+  "activitiesCitation": {
+    "sourceId": "SRC-H01-01",
+    "quote": "lễ rước kiệu, lễ tế, dâng hương, cầu nguyện quốc thái dân an,... Ngoài ra, còn có các hoạt động văn hóa, thể thao và vui chơi giải trí khác."
+  },
+  "meaning": {
+    "text": "Lễ hội tưởng nhớ công lao của Công chúa Huyền Trân, con gái vua Trần Nhân Tông, người được gả cho vua Chămpa Chế Mân để đổi lấy hai châu Ô, Lý (nguồn ghi: nay là Quảng Trị và Thừa Thiên Huế). Lễ hội thể hiện lòng biết ơn và tri ân, gìn giữ truyền thống văn hóa, giáo dục lòng yêu nước và tinh thần đoàn kết cho thế hệ trẻ.",
+    "textType": "paraphrase",
+    "citations": [
+      { "sourceId": "SRC-H01-01", "quote": "Công chúa Huyền Trân, con gái vua Trần Nhân Tông, được gả cho vua Chămpa Chế Mân để đổi lấy hai châu Ô, Lý (nay là Quảng Trị và Thừa Thiên Huế)" },
+      { "sourceId": "SRC-H01-01", "quote": "tưởng nhớ công lao to lớn của Công chúa Huyền Trân" },
+      { "sourceId": "SRC-H01-01", "quote": "thể hiện lòng biết ơn và tri ân" },
+      { "sourceId": "SRC-H01-01", "quote": "gìn giữ truyền thống văn hóa tốt đẹp của dân tộc, giáo dục lòng yêu nước và tinh thần đoàn kết cho thế hệ trẻ" }
+    ]
+  },
+  "themes": ["lịch sử", "tín ngưỡng"],
+  "themesNote": "Phân loại biên tập do người soạn đề xuất, không lấy từ nguồn. Cần thống nhất danh mục chủ đề với Hoàng Minh.",
+  "themeExamples": [
+    {
+      "theme": "lịch sử",
+      "summary": "Lễ hội tưởng nhớ Công chúa Huyền Trân, người gắn với việc Đại Việt nhận hai châu Ô, Lý qua cuộc hôn nhân với vua Chămpa Chế Mân.",
+      "textType": "paraphrase",
+      "sourceId": "SRC-H01-01"
+    },
+    {
+      "theme": "tín ngưỡng",
+      "summary": "Phần lễ gồm rước kiệu, tế, dâng hương và cầu nguyện quốc thái dân an, thể hiện lòng tri ân với người có công.",
+      "textType": "paraphrase",
+      "sourceId": "SRC-H01-01"
+    }
+  ],
+  "description": null,
+  "media": [],
+  "mediaNote": "Chưa có ảnh hợp quyền",
+  "reviews": [],
+  "sources": [
+    {
+      "id": "SRC-H01-01",
+      "title": "Lễ hội Đền Huyền Trân xuân Bính Ngọ 2026 “Ngưỡng vọng tiền nhân”",
+      "url": "https://hue.gov.vn/Du-khach/Thong-tin-du-khach/Su-kien/Chi-tiet-su-kien/mlid/20eb1896-be08-f111-9a80-1866dae8d0c9",
+      "publisher": "Cổng thông tin điện tử Thành phố Huế (UBND Thành phố Huế)",
+      "publishedAt": null,
+      "checkedAt": "2027-01-02",
+      "status": "pending_review"
+    }
+  ],
+  "author": "Phùng Văn Thanh Cao",
+  "reviewer": "Trịnh Tuấn Phong",
+  "recordStatus": "draft",
+  "simulated": false,
+  "openIssues": [
+    "Tọa độ chưa có: Phong bổ sung và kiểm tra.",
+    "Nguồn ghi hai cách về thời gian: 'mùng 9 tháng Giêng hằng năm' và 'năm nay 2 ngày, mùng 8–9'. Đã ghi cả hai.",
+    "Địa điểm ghi hai cách: 'Trung tâm Văn hóa Huyền Trân' và 'đền Huyền Trân'. Cần xác nhận có phải cùng một địa điểm.",
+    "Địa chỉ nguồn dùng 'quận Thuận Hóa' và 'tỉnh Thừa Thiên Huế'. Cần đối chiếu đơn vị hành chính hiện hành.",
+    "Nguồn không hiển thị ngày đăng, đơn vị tổ chức và khung giờ.",
+    "Đối chiếu 24–25/02/2026 với mùng 8–9 tháng Giêng dựa trên lịch âm (Tết Bính Ngọ 17/02/2026). Nguồn không tự ghi tương ứng này.",
+    "Báo chí nêu thêm các nghi lễ Phật giáo (Lễ Hưng tác, Bạch Phật khai kinh, Tiên thường, Cúng thí – Nhiên hoa đăng). Chưa đưa vào vì chưa đối chiếu với nguồn có thẩm quyền.",
+    "Năm mất của công chúa không thống nhất giữa các nguồn báo chí nên chưa ghi.",
+    "Các tên trường ngoài hợp đồng API 0.1 (activities, meaning, themes, citations...) cần chốt với Bách."
+  ]
+}
